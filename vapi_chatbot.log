@@ -1,0 +1,396 @@
+2026-03-13 16:45:11,371 - __main__ - DEBUG - API Key (first 15 chars): 57d85dde-e72a-4...
+2026-03-13 16:45:11,371 - __main__ - DEBUG - Full API Key Length: 36 chars
+2026-03-13 16:45:11,372 - __main__ - DEBUG - Configuration:
+2026-03-13 16:45:11,372 - __main__ - DEBUG -   - Assistant ID: None
+2026-03-13 16:45:11,372 - __main__ - DEBUG -   - Voice Provider: 11labs
+2026-03-13 16:45:11,372 - __main__ - DEBUG -   - Voice ID: Rachel
+2026-03-13 16:45:11,372 - __main__ - DEBUG -   - Model: gpt-4o-mini
+2026-03-13 16:45:11,373 - __main__ - DEBUG -   - Max Duration: 900s
+2026-03-13 16:45:11,373 - __main__ - DEBUG - Creating inline assistant
+2026-03-13 16:45:11,375 - __main__ - DEBUG - Headers: {'Authorization': '57d85dde-e72a-4b10-a...', 'Content-Type': 'application/json'}
+2026-03-13 16:45:11,375 - __main__ - DEBUG - Payload: {
+  "assistant": {
+    "firstMessage": "Hello! I'm your AI assistant powered by Vapi. How can I help you today?",
+    "model": {
+      "provider": "openai",
+      "model": "gpt-4o-mini",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful, friendly AI assistant.\n- Provide clear and concise responses\n- Be empathetic and understanding\n- Ask clarifying questions when needed\n- Keep responses under 2 minutes of speech"
+        }
+      ]
+    },
+    "voice": {
+      "provider": "11labs",
+      "voiceId": "Rachel"
+    },
+    "recordingEnabled": true,
+    "maxDurationSeconds": 900,
+    "firstMessageMode": "assistant-speaks-first"
+  }
+}
+2026-03-13 16:45:11,379 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): api.vapi.ai:443
+2026-03-13 16:45:12,024 - urllib3.connectionpool - DEBUG - https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 401 150
+2026-03-13 16:45:12,028 - __main__ - DEBUG - Response Headers: {'Date': 'Fri, 13 Mar 2026 11:15:10 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '150', 'Connection': 'keep-alive', 'x-powered-by': 'Express', 'access-control-allow-origin': '*', 'content-security-policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; form-action 'self'; frame-ancestors 'self'; connect-src 'self' https:; worker-src 'self' blob:", 'x-robots-tag': 'noindex', 'etag': 'W/"96-tbOLwFBmUvwpSMhsDit6LcsNTEQ"', 'cf-cache-status': 'DYNAMIC', 'set-cookie': '_cfuvid=c7AwSm1kPZi93H9o0njkTPrCH4LF8N6mLzkUpGVE.rM-1773400510.2958126-1.0.1.1-jN80v65W2lRc9vXkLhvkcTeOETKFtWkGftVbrcu6C0s; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.vapi.ai', 'Server': 'cloudflare', 'CF-RAY': '9dba9e855b9ca836-DEL', 'alt-svc': 'h3=":443"; ma=86400'}
+2026-03-13 16:45:12,029 - __main__ - DEBUG - Response Body: {"message":"Invalid Key. Hot tip, you may be using the private key instead of the public key, or vice versa.","error":"Unauthorized","statusCode":401}
+2026-03-13 16:45:12,031 - __main__ - ERROR - Error Response: {"message":"Invalid Key. Hot tip, you may be using the private key instead of the public key, or vice versa.","error":"Unauthorized","statusCode":401}
+2026-03-13 16:45:12,032 - __main__ - ERROR - Error JSON: {
+  "message": "Invalid Key. Hot tip, you may be using the private key instead of the public key, or vice versa.",
+  "error": "Unauthorized",
+  "statusCode": 401
+}
+[2026-03-13 16:48:03,637] [INFO] Loading sidebar configuration...
+[2026-03-13 16:48:03,638] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:48:03,666] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:48:03,962] [INFO] Loading sidebar configuration...
+[2026-03-13 16:48:03,962] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:48:03,988] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:48:04,216] [INFO] Loading sidebar configuration...
+[2026-03-13 16:48:04,217] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:48:04,241] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:48:05,954] [INFO] Loading sidebar configuration...
+[2026-03-13 16:48:05,955] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:48:05,963] [INFO] Starting Vapi call...
+[2026-03-13 16:48:05,964] [DEBUG] Using key (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:48:05,964] [DEBUG] Key length: 36 chars
+[2026-03-13 16:48:05,964] [DEBUG] Assistant ID: None
+[2026-03-13 16:48:05,964] [DEBUG] Voice Provider: 11labs
+[2026-03-13 16:48:05,965] [DEBUG] Voice ID: Rachel
+[2026-03-13 16:48:05,965] [DEBUG] Model: gpt-4o-mini
+[2026-03-13 16:48:05,965] [DEBUG] Max Duration: 900s
+[2026-03-13 16:48:05,965] [DEBUG] Creating inline assistant
+[2026-03-13 16:48:05,966] [INFO] Calling https://api.vapi.ai/call/web...
+[2026-03-13 16:48:05,966] [DEBUG] Auth Key: 2aed18c9-9f45-4f8b-a...
+[2026-03-13 16:48:05,970] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:48:06,687] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1378
+[2026-03-13 16:48:06,688] [INFO] Response Status Code: 201
+[2026-03-13 16:48:06,688] [DEBUG] Response Body (first 500 chars): {"subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9},"id":"019ce6ea-f9fc-7000-95d0-943ee7c0793a","orgId":"36a4efd9-560c-484e-a760-57b39f6301ff","createdAt":"2026-03-13T11:18:05.052Z","updatedAt":"2026-03-13T11:18:05.052Z","type":"webCall","cost":0,"monitor":{"listenUrl":"wss://phone-call-websocket.aws-us-west-2-backend-production2.vapi.ai/019ce6ea-f9fc-7000-95d0-943ee7c0793a/listen","controlUrl":"https://phone-call-websocket.aws-us-west-2-backend-
+[2026-03-13 16:48:06,688] [INFO] SUCCESS! Call started!
+[2026-03-13 16:48:06,688] [INFO] Call ID: 019ce6ea-f9fc-7000-95d0-943ee7c0793a
+[2026-03-13 16:48:06,689] [INFO] Web URL: https://vapi.daily.co/aRW0noAcTuCYKguV5N2p
+[2026-03-13 16:48:06,689] [INFO] Status: queued
+[2026-03-13 16:48:06,712] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:50:10,748] [INFO] Loading sidebar configuration...
+[2026-03-13 16:50:10,748] [INFO] Loading sidebar configuration...
+[2026-03-13 16:50:10,749] [INFO] Loading sidebar configuration...
+[2026-03-13 16:50:10,750] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:10,750] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:10,752] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:10,813] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:50:10,813] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:50:10,814] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:50:11,388] [INFO] Loading sidebar configuration...
+[2026-03-13 16:50:11,389] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:11,410] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:50:13,361] [INFO] Loading sidebar configuration...
+[2026-03-13 16:50:13,362] [INFO] API Key entered (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:13,370] [INFO] Starting Vapi call...
+[2026-03-13 16:50:13,370] [DEBUG] Using key (first 15 chars): 2aed18c9-9f45-4...
+[2026-03-13 16:50:13,371] [DEBUG] Config - Voice: 11labs/Rachel, Model: gpt-4o-mini
+[2026-03-13 16:50:13,371] [DEBUG] Creating inline assistant
+[2026-03-13 16:50:13,371] [INFO] Calling https://api.vapi.ai/call/web...
+[2026-03-13 16:50:13,375] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:50:14,144] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1378
+[2026-03-13 16:50:14,146] [INFO] Response Status Code: 201
+[2026-03-13 16:50:14,146] [INFO] Call created! ID: 019ce6ec-ebe1-7000-9db1-e481b85c0cfc, Status: queued
+[2026-03-13 16:50:14,146] [INFO] Web URL: https://vapi.daily.co/yd65Jbs15aQQmHmYMuHR
+[2026-03-13 16:50:14,170] [INFO] Streamlit app loaded successfully
+[2026-03-13 16:52:43,320] [INFO] App loaded
+[2026-03-13 16:52:46,019] [INFO] Starting Vapi call...
+[2026-03-13 16:52:46,019] [DEBUG] API Key: 2aed18c9-9f45-4...
+[2026-03-13 16:52:46,020] [DEBUG] Model: gpt-3.5-turbo, Voice: 11labs/Rachel
+[2026-03-13 16:52:46,020] [DEBUG] Creating inline assistant
+[2026-03-13 16:52:46,020] [INFO] POST request to https://api.vapi.ai/call/web
+[2026-03-13 16:52:46,020] [DEBUG] Payload: {
+  "assistant": {
+    "firstMessage": "Hello! How can I help you today?",
+    "model": {
+      "provider": "openai",
+      "model": "gpt-3.5-turbo",
+      "systemPrompt": "You are a helpful, friendly assistant.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful, friendly assistant."
+        }
+      ],
+      "temperature": 0.7,
+      "maxTokens": 200
+    },
+    "voice": {
+      "provider": "11labs",
+      "voiceId": "Rachel"
+    },
+    "recordingE...
+[2026-03-13 16:52:46,023] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:52:46,898] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1561
+[2026-03-13 16:52:46,899] [INFO] Response Status: 201
+[2026-03-13 16:52:46,899] [INFO] SUCCESS! Call ID: 019ce6ef-408b-7eef-b6b1-72608ce14908
+[2026-03-13 16:52:46,899] [INFO] Status: queued
+[2026-03-13 16:52:46,899] [INFO] URL: https://vapi.daily.co/X2LtDuoDzHAkCQFW0Oc9
+[2026-03-13 16:52:46,919] [INFO] App loaded
+[2026-03-13 16:53:22,588] [INFO] App loaded
+[2026-03-13 16:53:30,571] [INFO] App loaded
+[2026-03-13 16:55:03,067] [INFO] App loaded
+[2026-03-13 16:55:04,359] [INFO] Starting Vapi call...
+[2026-03-13 16:55:04,359] [DEBUG] API Key: 2aed18c9-9f45-4...
+[2026-03-13 16:55:04,360] [DEBUG] Model: gpt-3.5-turbo, Voice: 11labs/Rachel
+[2026-03-13 16:55:04,360] [DEBUG] Creating inline assistant
+[2026-03-13 16:55:04,360] [INFO] POST request to https://api.vapi.ai/call/web
+[2026-03-13 16:55:04,360] [DEBUG] Payload: {
+  "assistant": {
+    "firstMessage": "Hello! How can I help you today?",
+    "model": {
+      "provider": "openai",
+      "model": "gpt-3.5-turbo",
+      "systemPrompt": "You are a helpful, friendly assistant.",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful, friendly assistant."
+        }
+      ],
+      "temperature": 0.7,
+      "maxTokens": 200
+    },
+    "voice": {
+      "provider": "11labs",
+      "voiceId": "Rachel"
+    },
+    "recordingE...
+[2026-03-13 16:55:04,363] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:55:05,135] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1561
+[2026-03-13 16:55:05,136] [INFO] Response Status: 201
+[2026-03-13 16:55:05,136] [INFO] SUCCESS! Call ID: 019ce6f1-5c67-7eef-b6c2-0a99ee386a38
+[2026-03-13 16:55:05,136] [INFO] Status: queued
+[2026-03-13 16:55:05,136] [INFO] URL: https://vapi.daily.co/4tn26o9ezzpSuasivKKN
+[2026-03-13 16:55:05,159] [INFO] App loaded
+[2026-03-13 16:55:32,239] [INFO] Ending call 019ce6f1-5c67-7eef-b6c2-0a99ee386a38...
+[2026-03-13 16:55:32,241] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:55:32,890] [DEBUG] https://api.vapi.ai:443 "DELETE /call/019ce6f1-5c67-7eef-b6c2-0a99ee386a38 HTTP/1.1" 401 150
+[2026-03-13 16:55:32,891] [WARNING] Failed to end: {"message":"Invalid Key. Hot tip, you may be using the private key instead of the public key, or vice versa.","error":"Unauthorized","statusCode":401}
+[2026-03-13 16:55:32,910] [INFO] App loaded
+[2026-03-13 16:59:16,399] [INFO] App loaded
+[2026-03-13 16:59:16,466] [INFO] App loaded
+[2026-03-13 16:59:16,534] [INFO] App loaded
+[2026-03-13 16:59:17,534] [INFO] App loaded
+[2026-03-13 16:59:18,614] [INFO] Starting Vapi call...
+[2026-03-13 16:59:18,614] [DEBUG] PUBLIC Key: 2aed81c9-9f45-4...
+[2026-03-13 16:59:18,614] [DEBUG] Config: gpt-3.5-turbo, 11labs/Rachel
+[2026-03-13 16:59:18,614] [INFO] POST /call/web with PUBLIC key...
+[2026-03-13 16:59:18,617] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 16:59:19,286] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 401 12
+[2026-03-13 16:59:19,287] [INFO] Response: 401
+[2026-03-13 16:59:19,287] [ERROR] Failed: 401 - unauthorized
+[2026-03-13 16:59:19,303] [INFO] App loaded
+[2026-03-13 17:00:32,514] [INFO] App loaded
+[2026-03-13 17:00:32,857] [INFO] App loaded
+[2026-03-13 17:00:32,858] [INFO] App loaded
+[2026-03-13 17:00:32,971] [INFO] App loaded
+[2026-03-13 17:00:33,637] [INFO] Starting Vapi call...
+[2026-03-13 17:00:33,637] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:00:33,637] [DEBUG] Config: gpt-3.5-turbo, 11labs/Rachel
+[2026-03-13 17:00:33,638] [INFO] POST /call/web with PUBLIC key...
+[2026-03-13 17:00:33,641] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:00:34,701] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1196
+[2026-03-13 17:00:34,702] [INFO] Response: 201
+[2026-03-13 17:00:34,702] [INFO] SUCCESS! Call ID: 019ce6f6-6373-7ee2-b6ec-9338abd35b0a
+[2026-03-13 17:00:34,703] [INFO] URL: https://vapi.daily.co/fmiT7wHV8gbMZGHgtier
+[2026-03-13 17:00:34,725] [INFO] App loaded
+[2026-03-13 17:01:08,425] [INFO] Ending call 019ce6f6-6373-7ee2-b6ec-9338abd35b0a with PRIVATE key...
+[2026-03-13 17:01:08,427] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:01:09,205] [DEBUG] https://api.vapi.ai:443 "DELETE /call/019ce6f6-6373-7ee2-b6ec-9338abd35b0a HTTP/1.1" 200 None
+[2026-03-13 17:01:09,207] [INFO] DELETE response: 200
+[2026-03-13 17:01:09,207] [INFO] Call ended successfully
+[2026-03-13 17:01:09,223] [INFO] App loaded
+[2026-03-13 17:07:06,607] [INFO] App loaded
+[2026-03-13 17:07:06,927] [INFO] App loaded
+[2026-03-13 17:07:07,205] [INFO] App loaded
+[2026-03-13 17:07:07,719] [INFO] App loaded
+[2026-03-13 17:09:08,119] [INFO] App loaded
+[2026-03-13 17:09:08,435] [INFO] App loaded
+[2026-03-13 17:09:08,672] [INFO] App loaded
+[2026-03-13 17:09:10,471] [INFO] App loaded
+[2026-03-13 17:09:11,509] [INFO] App loaded
+[2026-03-13 17:09:21,819] [INFO] App loaded
+[2026-03-13 17:09:36,079] [INFO] Starting Vapi call...
+[2026-03-13 17:09:36,079] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:09:36,079] [DEBUG] Config: gpt-3.5-turbo, 11labs/Rachel
+[2026-03-13 17:09:36,079] [INFO] POST /call/web with PUBLIC key...
+[2026-03-13 17:09:36,081] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:09:38,260] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 1196
+[2026-03-13 17:09:38,260] [INFO] Response: 201
+[2026-03-13 17:09:38,260] [INFO] SUCCESS! Call ID: 019ce6fe-a9dd-711f-b460-591360c278cd
+[2026-03-13 17:09:38,262] [INFO] URL: https://vapi.daily.co/IA3KZLhhiI1dtjNKR2Nd
+[2026-03-13 17:09:38,283] [INFO] App loaded
+[2026-03-13 17:10:23,333] [INFO] Ending call 019ce6fe-a9dd-711f-b460-591360c278cd with PRIVATE key...
+[2026-03-13 17:10:23,335] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:10:24,100] [DEBUG] https://api.vapi.ai:443 "DELETE /call/019ce6fe-a9dd-711f-b460-591360c278cd HTTP/1.1" 200 None
+[2026-03-13 17:10:24,101] [INFO] DELETE response: 200
+[2026-03-13 17:10:24,102] [INFO] Call ended successfully
+[2026-03-13 17:10:24,120] [INFO] App loaded
+[2026-03-13 17:11:58,494] [INFO] App loaded
+[2026-03-13 17:11:58,827] [INFO] App loaded
+[2026-03-13 17:11:58,827] [INFO] App loaded
+[2026-03-13 17:11:59,103] [INFO] App loaded
+[2026-03-13 17:12:21,465] [INFO] App loaded
+[2026-03-13 17:12:25,132] [INFO] Starting call with existing assistant: a76c17ce-fd7f-411b-a7ba-7990aafc1124
+[2026-03-13 17:12:25,132] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:12:25,132] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:12:25,132] [DEBUG] Payload: {"assistantId": "a76c17ce-fd7f-411b-a7ba-7990aafc1124"}
+[2026-03-13 17:12:25,137] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:12:25,894] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:12:25,895] [INFO] Response: 201
+[2026-03-13 17:12:25,895] [INFO] SUCCESS! Call ID: 019ce701-3dff-7000-849d-02247ccdf5d4
+[2026-03-13 17:12:25,896] [INFO] URL: https://vapi.daily.co/f9SC4pi7bnJXSyCb6EMm
+[2026-03-13 17:12:25,918] [INFO] App loaded
+[2026-03-13 17:12:49,080] [INFO] Ending call 019ce701-3dff-7000-849d-02247ccdf5d4 with PRIVATE key...
+[2026-03-13 17:12:49,082] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:12:49,969] [DEBUG] https://api.vapi.ai:443 "DELETE /call/019ce701-3dff-7000-849d-02247ccdf5d4 HTTP/1.1" 200 None
+[2026-03-13 17:12:49,970] [INFO] DELETE response: 200
+[2026-03-13 17:12:49,970] [INFO] Call ended successfully
+[2026-03-13 17:12:49,990] [INFO] App loaded
+[2026-03-13 17:14:21,752] [INFO] App loaded
+[2026-03-13 17:14:21,807] [INFO] App loaded
+[2026-03-13 17:14:21,808] [INFO] App loaded
+[2026-03-13 17:14:22,380] [INFO] App loaded
+[2026-03-13 17:14:22,595] [INFO] App loaded
+[2026-03-13 17:14:24,820] [INFO] App loaded
+[2026-03-13 17:14:37,165] [INFO] App loaded
+[2026-03-13 17:14:38,663] [INFO] Starting call with existing assistant: a76c17ce-fd7f-411b-a7ba-7990aafc1124
+[2026-03-13 17:14:38,663] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:14:38,663] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:14:38,663] [DEBUG] Payload: {"assistantId": "a76c17ce-fd7f-411b-a7ba-7990aafc1124"}
+[2026-03-13 17:14:38,666] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:14:39,364] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:14:39,365] [INFO] Response: 201
+[2026-03-13 17:14:39,365] [INFO] SUCCESS! Call ID: 019ce703-4752-7ee2-b75e-23caeb98e257
+[2026-03-13 17:14:39,365] [INFO] URL: https://vapi.daily.co/yk9RGI6PiZzv9ZA5eZ6F
+[2026-03-13 17:14:39,386] [INFO] App loaded
+[2026-03-13 17:15:11,494] [INFO] App loaded
+[2026-03-13 17:15:11,839] [INFO] App loaded
+[2026-03-13 17:15:12,125] [INFO] App loaded
+[2026-03-13 17:15:12,373] [INFO] App loaded
+[2026-03-13 17:15:22,634] [INFO] App loaded
+[2026-03-13 17:15:25,987] [INFO] Starting call with existing assistant: a76c17ce-fd7f-411b-a7ba-7990aafc1124
+[2026-03-13 17:15:25,987] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:15:25,988] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:15:25,988] [DEBUG] Payload: {"assistantId": "a76c17ce-fd7f-411b-a7ba-7990aafc1124"}
+[2026-03-13 17:15:25,991] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:15:26,767] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:15:26,768] [INFO] Response: 201
+[2026-03-13 17:15:26,768] [INFO] SUCCESS! Call ID: 019ce704-005d-7000-83b1-3058f216319a
+[2026-03-13 17:15:26,768] [INFO] URL: https://vapi.daily.co/o9kYM8OJ6m68hDOmV8Ir
+[2026-03-13 17:15:26,790] [INFO] App loaded
+[2026-03-13 17:16:04,033] [INFO] App loaded
+[2026-03-13 17:16:04,033] [INFO] App loaded
+[2026-03-13 17:16:04,635] [INFO] App loaded
+[2026-03-13 17:16:04,685] [INFO] App loaded
+[2026-03-13 17:16:05,072] [INFO] App loaded
+[2026-03-13 17:16:12,742] [INFO] App loaded
+[2026-03-13 17:16:14,418] [INFO] Starting call with existing assistant: a76c17ce-fd7f-411b-a7ba-7990aafc1124
+[2026-03-13 17:16:14,419] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:16:14,419] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:16:14,419] [DEBUG] Payload: {"assistantId": "a76c17ce-fd7f-411b-a7ba-7990aafc1124"}
+[2026-03-13 17:16:14,422] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:16:15,177] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:16:15,179] [INFO] Response: 201
+[2026-03-13 17:16:15,180] [INFO] SUCCESS! Call ID: 019ce704-bd82-7ccb-bcf8-7f328bce35d7
+[2026-03-13 17:16:15,180] [INFO] URL: https://vapi.daily.co/qDqzCeKASadS4oLGCk98
+[2026-03-13 17:16:15,205] [INFO] App loaded
+[2026-03-13 17:18:30,437] [INFO] App loaded
+[2026-03-13 17:18:30,811] [INFO] App loaded
+[2026-03-13 17:18:31,075] [INFO] App loaded
+[2026-03-13 17:18:31,372] [INFO] App loaded
+[2026-03-13 17:18:31,372] [INFO] App loaded
+[2026-03-13 17:18:35,409] [INFO] App loaded
+[2026-03-13 17:18:36,858] [INFO] Starting call with existing assistant: a6c24ede-57a4-4cfb-918f-980c38fd33d2
+[2026-03-13 17:18:36,858] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:18:36,858] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:18:36,859] [DEBUG] Payload: {"assistantId": "a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:18:36,862] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:18:37,637] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:18:37,638] [INFO] Response: 201
+[2026-03-13 17:18:37,638] [INFO] SUCCESS! Call ID: 019ce706-e9eb-7000-8fee-3d065c1175f5
+[2026-03-13 17:18:37,638] [INFO] URL: https://vapi.daily.co/tvfnrwy1do481ltSlUvU
+[2026-03-13 17:18:37,661] [INFO] App loaded
+[2026-03-13 17:20:01,848] [INFO] App loaded
+[2026-03-13 17:20:01,848] [INFO] App loaded
+[2026-03-13 17:20:01,972] [INFO] App loaded
+[2026-03-13 17:20:01,974] [INFO] App loaded
+[2026-03-13 17:20:02,564] [INFO] App loaded
+[2026-03-13 17:20:03,182] [INFO] App loaded
+[2026-03-13 17:20:09,756] [INFO] App loaded
+[2026-03-13 17:20:10,924] [INFO] Starting call with existing assistant: a6c24ede-57a4-4cfb-918f-980c38fd33d2
+[2026-03-13 17:20:10,924] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:20:10,924] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:20:10,925] [DEBUG] Payload: {"assistantId": "a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:20:10,928] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:20:11,696] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:20:11,697] [INFO] Response: 201
+[2026-03-13 17:20:11,698] [INFO] SUCCESS! Call ID: 019ce708-5969-7000-96d5-0db4aac1bd6f
+[2026-03-13 17:20:11,698] [INFO] URL: https://vapi.daily.co/PlJUW4mKMryPq7AAOVF9
+[2026-03-13 17:20:11,720] [INFO] App loaded
+[2026-03-13 17:22:05,297] [INFO] App loaded
+[2026-03-13 17:22:05,375] [INFO] App loaded
+[2026-03-13 17:22:05,444] [INFO] App loaded
+[2026-03-13 17:22:05,445] [INFO] App loaded
+[2026-03-13 17:22:05,445] [INFO] App loaded
+[2026-03-13 17:22:06,040] [INFO] App loaded
+[2026-03-13 17:22:06,893] [INFO] App loaded
+[2026-03-13 17:22:36,350] [INFO] App loaded
+[2026-03-13 17:22:37,545] [INFO] Starting call with existing assistant: a6c24ede-57a4-4cfb-918f-980c38fd33d2
+[2026-03-13 17:22:37,545] [DEBUG] PUBLIC Key: 2aed18c9-9f45-4...
+[2026-03-13 17:22:37,545] [INFO] POST /call/web with existing assistant...
+[2026-03-13 17:22:37,546] [DEBUG] Payload: {"assistantId": "a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:22:37,549] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:22:38,253] [DEBUG] https://api.vapi.ai:443 "POST /call/web HTTP/1.1" 201 907
+[2026-03-13 17:22:38,255] [INFO] Response: 201
+[2026-03-13 17:22:38,255] [DEBUG] Full Response: {"subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9},"id":"019ce70a-95de-7000-854c-41de4850126c","orgId":"36a4efd9-560c-484e-a760-57b39f6301ff","createdAt":"2026-03-13T11:52:36.574Z","updatedAt":"2026-03-13T11:52:36.574Z","type":"webCall","cost":0,"monitor":{"listenUrl":"wss://phone-call-websocket.aws-us-west-2-backend-production2.vapi.ai/019ce70a-95de-7000-854c-41de4850126c/listen","controlUrl":"https://phone-call-websocket.aws-us-west-2-backend-production2.vapi.ai/019ce70a-95de-7000-854c-41de4850126c/control"},"transport":{"conversationType":"voice","provider":"daily","videoRecordingEnabled":false,"assistantVideoEnabled":false,"roomDeleteOnUserLeaveEnabled":true,"callUrl":"https://vapi.daily.co/cD7vnJ56EMKsJUEx6uK5"},"webCallUrl":"https://vapi.daily.co/cD7vnJ56EMKsJUEx6uK5","status":"queued","assistantId":"a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:22:38,255] [INFO] SUCCESS! Call ID: 019ce70a-95de-7000-854c-41de4850126c
+[2026-03-13 17:22:38,256] [INFO] URL: https://vapi.daily.co/cD7vnJ56EMKsJUEx6uK5
+[2026-03-13 17:22:38,256] [INFO] Call Status: queued
+[2026-03-13 17:22:38,256] [DEBUG] Assistant ID in response: None
+[2026-03-13 17:22:38,276] [INFO] App loaded
+[2026-03-13 17:23:05,778] [INFO] Ending call 019ce70a-95de-7000-854c-41de4850126c with PRIVATE key...
+[2026-03-13 17:23:05,780] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:23:06,532] [DEBUG] https://api.vapi.ai:443 "DELETE /call/019ce70a-95de-7000-854c-41de4850126c HTTP/1.1" 200 None
+[2026-03-13 17:23:06,533] [INFO] DELETE response: 200
+[2026-03-13 17:23:06,533] [INFO] Call ended successfully
+[2026-03-13 17:23:06,551] [INFO] App loaded
+[2026-03-13 17:24:42,344] [INFO] App loaded
+[2026-03-13 17:24:42,423] [INFO] App loaded
+[2026-03-13 17:24:42,905] [INFO] App loaded
+[2026-03-13 17:24:43,162] [INFO] App loaded
+[2026-03-13 17:24:43,163] [INFO] App loaded
+[2026-03-13 17:25:06,095] [INFO] App loaded
+[2026-03-13 17:25:07,892] [INFO] Starting call with assistant: a6c24ede-57a4-4cfb-918f-980c38fd33d2
+[2026-03-13 17:25:07,893] [DEBUG] Using PRIVATE key endpoint...
+[2026-03-13 17:25:07,893] [INFO] POST /call with existing assistant (using PRIVATE key)...
+[2026-03-13 17:25:07,893] [DEBUG] Payload: {"assistantId": "a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:25:07,896] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:25:08,590] [DEBUG] https://api.vapi.ai:443 "POST /call HTTP/1.1" 400 226
+[2026-03-13 17:25:08,590] [INFO] Response: 400
+[2026-03-13 17:25:08,591] [DEBUG] Full Response: {"statusCode":400,"message":"Couldn't Get Phone Number. Need Either `phoneNumberId` Or `phoneNumber`.","error":"Bad Request","subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9}}
+[2026-03-13 17:25:08,591] [ERROR] Failed: HTTP 400
+[2026-03-13 17:25:08,591] [ERROR] Error: {"statusCode":400,"message":"Couldn't Get Phone Number. Need Either `phoneNumberId` Or `phoneNumber`.","error":"Bad Request","subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9}}
+[2026-03-13 17:25:08,612] [INFO] App loaded
+[2026-03-13 17:25:53,376] [INFO] App loaded
+[2026-03-13 17:25:53,377] [INFO] App loaded
+[2026-03-13 17:25:53,936] [INFO] App loaded
+[2026-03-13 17:25:53,994] [INFO] App loaded
+[2026-03-13 17:25:54,382] [INFO] App loaded
+[2026-03-13 17:25:54,383] [INFO] App loaded
+[2026-03-13 17:26:11,648] [INFO] App loaded
+[2026-03-13 17:26:12,877] [INFO] Starting call with assistant: a6c24ede-57a4-4cfb-918f-980c38fd33d2
+[2026-03-13 17:26:12,877] [DEBUG] Using PRIVATE key endpoint...
+[2026-03-13 17:26:12,877] [INFO] POST /call with existing assistant (using PRIVATE key)...
+[2026-03-13 17:26:12,878] [DEBUG] Payload: {"assistantId": "a6c24ede-57a4-4cfb-918f-980c38fd33d2"}
+[2026-03-13 17:26:12,883] [DEBUG] Starting new HTTPS connection (1): api.vapi.ai:443
+[2026-03-13 17:26:13,537] [DEBUG] https://api.vapi.ai:443 "POST /call HTTP/1.1" 400 226
+[2026-03-13 17:26:13,538] [INFO] Response: 400
+[2026-03-13 17:26:13,538] [DEBUG] Full Response: {"statusCode":400,"message":"Couldn't Get Phone Number. Need Either `phoneNumberId` Or `phoneNumber`.","error":"Bad Request","subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9}}
+[2026-03-13 17:26:13,539] [ERROR] Failed: HTTP 400
+[2026-03-13 17:26:13,539] [ERROR] Error: {"statusCode":400,"message":"Couldn't Get Phone Number. Need Either `phoneNumberId` Or `phoneNumber`.","error":"Bad Request","subscriptionLimits":{"concurrencyBlocked":false,"concurrencyLimit":10,"remainingConcurrentCalls":9}}
+[2026-03-13 17:26:13,555] [INFO] App loaded
