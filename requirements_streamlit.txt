@@ -10,7 +10,7 @@ httpx==0.25.1
 pydantic==2.4.2
 
 # HTTP Client (for Vapi API calls)
-requests==2.31.0
+requests==2.32.4
 
 # Utilities
 python-dotenv==1.0.0
