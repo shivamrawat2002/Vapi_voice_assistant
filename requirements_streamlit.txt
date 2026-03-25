@@ -1,5 +1,5 @@
 # Streamlit Frontend
-streamlit==1.28.1
+streamlit==1.54.0
 streamlit-option-menu==0.3.2
 
 # FastAPI Backend
